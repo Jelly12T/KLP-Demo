@@ -1,0 +1,21 @@
+{
+  "hardChecks": ["api1", "illumination"],
+  "riskThreshold": null,
+  "weights": {
+    "VIRTUAL_CAMERA_LABEL": 1,
+    "NO_CAMERA_CONTROLS": 2,
+    "DEVICE_CHANGE": 2,
+    "TAB_HIDDEN": 1,
+    "WEBDRIVER": 3
+  },
+  "messages": {
+    "PAD_FAIL": "Phát hiện tấn công trình diễn",
+    "FACESWAP": "Phát hiện faceswap",
+    "ILLUMINATION_MISMATCH": "Ánh phản chiếu không khớp chuỗi màu",
+    "VIRTUAL_CAMERA_LABEL": "Tên camera giống camera ảo",
+    "NO_CAMERA_CONTROLS": "Camera không có điều khiển phơi sáng/lấy nét/cân bằng trắng",
+    "DEVICE_CHANGE": "Đổi thiết bị camera trong phiên",
+    "TAB_HIDDEN": "Tab mất focus hoặc bị ẩn",
+    "WEBDRIVER": "Trình duyệt bị tự động hóa"
+  }
+}

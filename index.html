@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>KLP demo</title>
+  <style>
+    body { font-family: system-ui; margin: 0; display: grid; grid-template-rows: auto 1fr; height: 100vh; }
+    header { display: flex; gap: 8px; padding: 8px; border-bottom: 1px solid #ccc; }
+    main { display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; }
+    section { padding: 16px; overflow: auto; }
+    #user { border-right: 1px solid #ccc; }
+    #sdk-root { min-height: 360px; background: #111; }
+    #verdict { font-size: 40px; font-weight: 700; margin-top: 16px; }
+    table { border-collapse: collapse; width: 100%; }
+    td, th { border: 1px solid #ccc; padding: 4px 8px; text-align: left; }
+    textarea { width: 100%; height: 240px; font-family: monospace; }
+  </style>
+</head>
+<body>
+  <header>
+    <select id="mode">
+      <option value="current">Hiện tại</option>
+      <option value="new">Mới</option>
+    </select>
+    <select id="camera"></select>
+    <button id="start">Bắt đầu</button>
+  </header>
+  <main>
+    <section id="user">
+      <div id="sdk-root"></div>
+      <div id="verdict"></div>
+    </section>
+    <section id="risk">
+      <h3>Bảng rủi ro</h3>
+      <div id="report"></div>
+      <h3>Cấu hình</h3>
+      <textarea id="config"></textarea>
+      <button id="apply">Áp dụng</button>
+    </section>
+  </main>
+  <!-- SDK dạng file build: bỏ vào public/ rồi nạp ở đây, trước main.js -->
+  <!-- <script src="/old-face-sdk.js"></script> -->
+  <!-- <script src="/new-face-sdk.js"></script> -->
+  <!-- <script src="/insight-sdk.js"></script> -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
