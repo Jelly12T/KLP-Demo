@@ -1,8 +1,9 @@
 // 4 case × 2 chế độ, khớp bảng nghiệm thu. Chọn case qua URL: ?mock=1 … ?mock=4
-const ok = { name: 'api1', passed: true };
-const illumOk = { name: 'illumination', passed: true };
-const pad = { name: 'api1', passed: false, code: 'PAD_FAIL' };
-const swap = { name: 'api1', passed: false, code: 'FACESWAP' };
+// Mã lý do là mã thật của API 1 (20 = chụp từ màn hình, 33 = faceswap).
+const ok = { name: 'api1', passed: true, code: null };
+const illumOk = { name: 'illumination', passed: true, code: null };
+const pad = { name: 'api1', passed: false, code: 20 };
+const swap = { name: 'api1', passed: false, code: 33 };
 const illumFail = { name: 'illumination', passed: false, code: 'ILLUMINATION_MISMATCH' };
 const obs = ['VIRTUAL_CAMERA_LABEL', 'NO_CAMERA_CONTROLS'];
 
